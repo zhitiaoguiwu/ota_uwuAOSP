@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1798637221,
+    "type": "unofficial",
+    "version": "17.0.206",
+    "files": [
+      {
+        "filename": "uwu_manet-ota.zip",
+        "url": "https://downloads.sourceforge.net/project/zhitiao-roms/manet/uwuAOSP/uwu_manet-ota.zip",
+        "size": 4069498449,
+        "sha256": "6d636a33a034072f8ba4895a40d7df417f3afcf1d6868ccd4e94251fadb52067",
+        "os_sdk_level": 37,
+        "os_patch_level": "2026-12-01"
+      }
+    ]
+  }
+]
